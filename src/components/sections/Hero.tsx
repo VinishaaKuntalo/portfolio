@@ -13,7 +13,7 @@ export function Hero() {
           </span>
         </Reveal>
         <Reveal delay={80}>
-          <h1 className="mt-5 max-w-3xl text-balance text-5xl font-semibold tracking-tight text-zinc-900 md:text-7xl">
+          <h1 className="mt-5 max-w-3xl text-balance font-display text-5xl font-semibold tracking-tight text-zinc-900 md:text-7xl">
             Thoughtful websites, built with care.
           </h1>
         </Reveal>

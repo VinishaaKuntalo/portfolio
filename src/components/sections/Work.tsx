@@ -32,7 +32,7 @@ function ProjectCard({ project }: { project: Project }) {
               {project.status}
             </span>
           </div>
-          <h3 className="text-2xl font-semibold tracking-tight text-zinc-900">{project.name}</h3>
+          <h3 className="font-display text-2xl font-semibold tracking-tight text-zinc-900">{project.name}</h3>
           <p className="text-sm leading-relaxed text-zinc-600">{project.summary}</p>
           <div className="flex flex-wrap gap-2">
             {project.tags.map((tag) => (

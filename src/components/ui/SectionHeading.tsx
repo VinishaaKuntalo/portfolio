@@ -21,7 +21,7 @@ export function SectionHeading({
         </span>
       )}
       <h2
-        className={`text-3xl font-semibold tracking-tight md:text-4xl ${
+        className={`font-display text-3xl font-semibold tracking-tight md:text-4xl ${
           light ? "text-white" : "text-zinc-900"
         }`}
       >

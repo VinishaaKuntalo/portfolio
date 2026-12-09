@@ -19,7 +19,7 @@ export function Navbar() {
       }`}
     >
       <Container className="flex items-center justify-between py-4">
-        <a href="#top" className="text-base font-semibold tracking-tight text-zinc-900">
+        <a href="#top" className="font-display text-lg font-semibold tracking-tight text-zinc-900">
           {profile.name}
         </a>
 
