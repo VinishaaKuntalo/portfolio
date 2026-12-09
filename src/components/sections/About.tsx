@@ -19,6 +19,13 @@ export function About() {
             their real details (hours, services, reviews), with the SEO groundwork done from day one, based
             here in {profile.location}.
           </p>
+          <p className="mt-4 text-base leading-relaxed text-zinc-600">
+            By day, I work as a Senior Database Engineer with 7+ years in enterprise database and cloud
+            platforms — the same reliability and attention to detail carries over into every site I build.{" "}
+            <a href="./engineering.html" className="link-underline font-medium text-zinc-900">
+              See my technical background →
+            </a>
+          </p>
         </Reveal>
 
         <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-3">

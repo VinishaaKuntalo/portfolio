@@ -1,0 +1,23 @@
+import { Footer } from "./components/layout/Footer";
+import { EngineeringBackground } from "./components/sections/EngineeringBackground";
+import { EngineeringCapabilities } from "./components/sections/EngineeringCapabilities";
+import { EngineeringContact } from "./components/sections/EngineeringContact";
+import { EngineeringHero } from "./components/sections/EngineeringHero";
+import { EngineeringNav } from "./components/sections/EngineeringNav";
+import { EngineeringPhilosophy } from "./components/sections/EngineeringPhilosophy";
+
+function EngineeringApp() {
+  return (
+    <div className="font-sans">
+      <EngineeringNav />
+      <EngineeringHero />
+      <EngineeringBackground />
+      <EngineeringCapabilities />
+      <EngineeringPhilosophy />
+      <EngineeringContact />
+      <Footer />
+    </div>
+  );
+}
+
+export default EngineeringApp;
