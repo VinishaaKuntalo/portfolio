@@ -4,7 +4,7 @@ import { Reveal } from "../ui/Reveal";
 
 export function EngineeringPhilosophy() {
   return (
-    <section className="bg-zinc-50 py-24">
+    <section className="bg-paper py-24">
       <Container className="max-w-2xl">
         <Reveal>
           <blockquote className="border-l-2 border-accent pl-6 font-display text-2xl leading-snug tracking-tight text-zinc-900 md:text-3xl">

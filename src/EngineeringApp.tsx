@@ -5,6 +5,7 @@ import { EngineeringContact } from "./components/sections/EngineeringContact";
 import { EngineeringHero } from "./components/sections/EngineeringHero";
 import { EngineeringNav } from "./components/sections/EngineeringNav";
 import { EngineeringPhilosophy } from "./components/sections/EngineeringPhilosophy";
+import { EngineeringRelatedWork } from "./components/sections/EngineeringRelatedWork";
 
 function EngineeringApp() {
   return (
@@ -13,6 +14,7 @@ function EngineeringApp() {
       <EngineeringHero />
       <EngineeringBackground />
       <EngineeringCapabilities />
+      <EngineeringRelatedWork />
       <EngineeringPhilosophy />
       <EngineeringContact />
       <Footer />
