@@ -14,9 +14,9 @@ function EngineeringApp() {
       <EngineeringHero />
       <EngineeringBackground />
       <EngineeringCapabilities />
-      <EngineeringRelatedWork />
       <EngineeringPhilosophy />
       <EngineeringContact />
+      <EngineeringRelatedWork />
       <Footer />
     </div>
   );

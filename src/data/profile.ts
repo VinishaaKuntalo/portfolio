@@ -115,7 +115,7 @@ export const services: ServicePackage[] = [
   },
   {
     name: "SEO & Performance",
-    description: "Structured data, meta tags, sitemaps and fast-loading pages so your business shows up on Google.",
+    description: "Structured data, meta tags, sitemaps and crawlable, fast-loading pages — the technical foundation search engines need to find and index your site.",
   },
   {
     name: "Booking & Integrations",
